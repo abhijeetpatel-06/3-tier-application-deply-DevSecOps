@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Employees</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Employees</h1>
+  <form id="form">
+    <input name="name" placeholder="Name" required maxlength="100">
+    <input name="email" type="email" placeholder="Email" required maxlength="150">
+    <input name="department" placeholder="Department" required maxlength="80">
+    <input name="position" placeholder="Position" required maxlength="80">
+    <button id="save">Add</button>
+    <button type="reset">Clear</button>
+  </form>
+  <p id="message" role="status"></p>
+  <input id="search" type="search" placeholder="Search name, email or department">
+  <div class="scroll"><table>
+    <thead><tr><th>Name</th><th>Email</th><th>Department</th><th>Position</th><th></th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table></div>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+pipeline {
+  agent any
+  stages {
+    stage('Not ready') {
+      steps { error 'Pipeline is written in Phase 9' }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "ems-app",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/server.js",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/*.test.js",
+    "lint": "for f in src/*.js public/*.js tests/*.js; do node --check $f || exit 1; done"
+  },
+  "dependencies": { "express": "^5.1.0", "mysql2": "^3.14.0", "prom-client": "^15.1.3" }
+}

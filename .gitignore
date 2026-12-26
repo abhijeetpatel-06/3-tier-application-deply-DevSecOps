@@ -1,0 +1,15 @@
+# secrets stay out of git
+.env
+*.pem
+*.tfvars
+!*.tfvars.example
+# terraform
+.terraform/
+*.tfstate*
+*.tfplan
+tfplan
+backend.hcl
+# node
+node_modules/
+coverage/
+*.log
